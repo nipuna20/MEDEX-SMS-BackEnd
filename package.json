@@ -4,9 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js",
+    "start": "node init && node index.js",
     "test": "env-cmd -f ./env-config/dev.env jest --watchAll --runInBand",
-    "dev": "env-cmd -f ./env-config/dev.env nodemon ./index.js"
+    "dev": "node init && env-cmd -f ./env-config/dev.env nodemon ./index.js"
   },
   "jest": {
     "testEnvironment": "node"
